@@ -18707,6 +18707,18 @@
             "estado": "Pagado",
             "anomalia": false,
             "desviacion_pct": 0
+        },
+        {
+            "periodo": "2026-12",
+            "rubro": "Administración",
+            "concepto": "Honorarios administración, Administración Magariños, Honorarios mes de Diciembre. FC-C-0003-00000791, CUIT: 24287539408",
+            "monto": 1119000.0,
+            "tipo": "Fijo",
+            "servicio": null,
+            "empleado": null,
+            "estado": "Pagado",
+            "anomalia": false,
+            "desviacion_pct": 0
         }
     ],
     "balances": [
@@ -19379,9 +19391,24 @@
             "deuda_acumulada": 30759290.43,
             "patrimonio_neto": 43319575.84,
             "saldo_disponibilidades": 12560285.41,
-            "pagos_prorrateo": 351697.38,
-            "multas_prorrateo": 0.0,
-            "intereses_prorrateo": 0.0,
+            "pagos_prorrateo": 21175609.18,
+            "multas_prorrateo": 350000.0,
+            "intereses_prorrateo": 396119.74,
+            "saldo_caja_efectivo": 2108606.73,
+            "recaudado_efectivo_mes": 0.0
+        },
+        {
+            "periodo": "2026-12",
+            "ingresos": 650743.15,
+            "egresos": 1119000.0,
+            "saldo_banco": 9983421.83,
+            "recaudado_termino": 0.0,
+            "deuda_acumulada": 30108545.76,
+            "patrimonio_neto": 42200574.32,
+            "saldo_disponibilidades": 12092028.56,
+            "pagos_prorrateo": 0,
+            "multas_prorrateo": 0,
+            "intereses_prorrateo": 0,
             "saldo_caja_efectivo": 2108606.73,
             "recaudado_efectivo_mes": 0.0
         },
@@ -20097,6 +20124,30 @@
             "ref_2amb_monto": 142309.57,
             "desvio_2amb_monto": -42309.57,
             "desvio_2amb_pct": -29.7
+        },
+        {
+            "periodo": "2026-12",
+            "uf": "134",
+            "propietario": "Novellino/ Crossetto",
+            "motivo": "Por dejar ascensor trabado",
+            "monto": 175000.0,
+            "dpto": "12 B",
+            "ref_2amb_periodo": "2026-11",
+            "ref_2amb_monto": 138665.43,
+            "desvio_2amb_monto": 36334.57,
+            "desvio_2amb_pct": 26.2
+        },
+        {
+            "periodo": "2026-12",
+            "uf": "172",
+            "propietario": "Nuñez/ fleitas",
+            "motivo": "Por no respetar uso correcto SUM",
+            "monto": 175000.0,
+            "dpto": "19 D",
+            "ref_2amb_periodo": "2026-11",
+            "ref_2amb_monto": 138665.43,
+            "desvio_2amb_monto": 36334.57,
+            "desvio_2amb_pct": 26.2
         }
     ],
     "referencia_2amb": {
@@ -20130,7 +20181,8 @@
         "2026-07": 114713.24,
         "2026-08": 113600.67,
         "2026-09": 142309.57,
-        "2026-10": 123549.75
+        "2026-10": 123549.75,
+        "2026-11": 138665.43
     },
     "unidades_padron": [
         {
