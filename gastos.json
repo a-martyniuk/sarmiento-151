@@ -19406,9 +19406,9 @@
             "deuda_acumulada": 30108545.76,
             "patrimonio_neto": 42200574.32,
             "saldo_disponibilidades": 12092028.56,
-            "pagos_prorrateo": 0,
-            "multas_prorrateo": 0,
-            "intereses_prorrateo": 0,
+            "pagos_prorrateo": 650743.15,
+            "multas_prorrateo": 0.0,
+            "intereses_prorrateo": 0.0,
             "saldo_caja_efectivo": 2108606.73,
             "recaudado_efectivo_mes": 0.0
         },
